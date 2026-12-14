@@ -1,0 +1,19 @@
+h1{
+    text-align: center;
+}
+
+.art
+{width: 500px;
+align-items: center;
+margin-left: 235px;
+}
+
+.snowone{
+    display: flex;
+    margin-left: 400px;
+}
+
+p{
+    text-align: center;
+    align-items: center;
+}
