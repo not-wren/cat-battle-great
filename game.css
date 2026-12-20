@@ -1,0 +1,29 @@
+h5{
+    text-align: center;
+}
+#ani + div {
+     margin-bottom: 20px; 
+}
+
+#bur + div {
+     margin-bottom: 20px; 
+}
+
+#cas + div {
+     margin-bottom: 20px; 
+}
+
+#sur + div {
+     margin-bottom: 20px; 
+}
+
+div + h5 {
+    margin-bottom: 20px;
+}
+
+p{
+     text-align: center;
+     font-size: 30px;
+     line-height: 1.8;
+}
+
