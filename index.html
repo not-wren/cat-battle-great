@@ -49,8 +49,35 @@
             </pre>
         </div>
     </div>
+    <p style="text-align: center;">Days Till Christmas:</p>
+    <p id="demo" style="text-align: center;"></p>
+    <script>
+var countDownDate = new Date("Dec 25, 2026 00:00:00").getTime();
+
+ var x = setInterval(function() {
+
+  var now = new Date().getTime();
+
+  var distance = countDownDate - now;
+
+  var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+  var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+  var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+    
+  //output id="demo"
+  document.getElementById("demo").innerHTML = days + "d " + hours + "h "
+  + minutes + "m " + seconds + "s ";
+
+  if (distance < 0) {
+    clearInterval(x);
+    document.getElementById("demo").innerHTML = "Christmas has passed!";
+  }
+}, 1000);
+</script>
     <footer>
-        <a href="game.html" style="margin-left: 650px;">Snowy Games</a>
+        <a href="game.html"> <p style="text-align: center;">Snowy Games</a> 
+        <a href="acti.html"> <p style="text-align: center;">Winter Activities</p> </a>
     </footer>
 </body>
 </html>
