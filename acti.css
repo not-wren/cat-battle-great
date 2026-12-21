@@ -1,0 +1,11 @@
+div{
+    position: relative;
+}
+
+body{
+    background-image: url('https://user-cdn.hackclub-assets.com/01a29a30-1670-7c27-8384-c7b6827475d0/untitled-pixel-art%401x%20%2817%29.png');
+}
+
+.corner{
+      border-radius: 25px;
+}

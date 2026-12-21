@@ -1,6 +1,16 @@
 h1{
     text-align: center;
 }
+body{
+     background-image: url('https://i.imgur.com/mb3YsM5.png');
+     background-repeat: no-repeat;
+     background-size: cover;
+}
+
+background-image{
+    rotate: 180deg;
+    
+}
 
 .art
 {width: 500px;
