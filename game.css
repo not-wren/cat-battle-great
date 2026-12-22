@@ -1,6 +1,21 @@
 h5{
     text-align: center;
 }
+p, h1, h5 {
+  cursor: url('https://cdn.hackclub.com/01a1cac4-54a3-7a24-bfdf-9f94ddad0171/%5BAngel%20heart%20(blue%20ver.)%5D%20text%20select.cur'), auto;
+}
+
+div{
+  cursor: url('https://cdn.hackclub.com/01a1cac4-39d3-7b2a-955c-e35a88aeda55/%5BAngel%20heart%20(blue%20ver.)%5D%20normal%20select.cur'), auto;
+}
+
+body {
+  cursor: url('https://cdn.hackclub.com/01a1cac4-39d3-7b2a-955c-e35a88aeda55/%5BAngel%20heart%20(blue%20ver.)%5D%20normal%20select.cur'), auto;
+}
+
+a{
+  cursor: url('https://cdn.hackclub.com/01a1cac8-3136-7c13-98e7-3fe9ac2bd950/%5BAngel%20heart%20(blue%20ver.)%5D%20link%20select.cur'), pointer;
+}
 
 /*doesn't work as intended ):
 .cross + #anima{
@@ -60,7 +75,26 @@ h5{
 
 #snow{
      font-family: "Short Stack";
+     font-size: 70px;
 }
+
+#cap{
+     font-family: "Short Stack";
+}
+
+#burrow{
+     font-family: "Lekton";
+}
+
+#chill{
+     font-family: "DotGothic16";
+     letter-spacing: 2px;
+}
+
+#punk{
+     font-family: "Aldrich";
+}
+
 
 .anta-regular {
   font-family: "Anta", sans-serif;
@@ -104,6 +138,23 @@ h5{
   font-style: normal;
 }
 
+.lekton-regular {
+  font-family: "Lekton", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.dotgothic16-regular {
+  font-family: "DotGothic16", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.aldrich-regular {
+  font-family: "Aldrich", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
 
 a:link {
   color: rgb(0, 19, 128);

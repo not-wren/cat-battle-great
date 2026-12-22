@@ -6,6 +6,18 @@ body{
     background-image: url('https://user-cdn.hackclub-assets.com/01a29a30-1670-7c27-8384-c7b6827475d0/untitled-pixel-art%401x%20%2817%29.png');
 }
 
+div{
+  cursor: url('https://cdn.hackclub.com/01a1cac4-39d3-7b2a-955c-e35a88aeda55/%5BAngel%20heart%20(blue%20ver.)%5D%20normal%20select.cur'), auto;
+}
+
+body {
+  cursor: url('https://cdn.hackclub.com/01a1cac4-39d3-7b2a-955c-e35a88aeda55/%5BAngel%20heart%20(blue%20ver.)%5D%20normal%20select.cur'), auto;
+}
+
+a{
+  cursor: url('https://cdn.hackclub.com/01a1cac8-3136-7c13-98e7-3fe9ac2bd950/%5BAngel%20heart%20(blue%20ver.)%5D%20link%20select.cur'), pointer;
+}
+
 p{
   font-family: "Short Stack";
   text-shadow: 1px 1.5px rgb(255, 255, 255);
