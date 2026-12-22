@@ -2,6 +2,11 @@ h5{
     text-align: center;
 }
 
+/*doesn't work as intended ):
+.cross + #anima{
+     margin-bottom: -90px;
+}*/
+
 #ani + div {
      margin-bottom: 20px; 
 }
@@ -26,5 +31,98 @@ p{
      text-align: center;
      font-size: 30px;
      line-height: 1.8;
+}
+
+h5{
+     font-family: "Darumadrop One";
+}
+
+
+#anima{
+     font-family: "Darumadrop One";
+     font-size: 55px;
+}
+
+#wint{
+     font-family: "Xanh Mono";
+     font-size: 45px;
+}
+
+#cast{
+     font-family: "VT323";
+     font-size: 75px;
+}
+
+#frost{
+     font-family: "Anta";
+     font-size: 50px;
+}
+
+#snow{
+     font-family: "Short Stack";
+}
+
+.anta-regular {
+  font-family: "Anta", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.michroma-regular {
+  font-family: "Michroma", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.darumadrop-one-regular {
+  font-family: "Darumadrop One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.xanh-mono-regular {
+  font-family: "Xanh Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.vt323-regular {
+  font-family: "VT323", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.anta-regular {
+  font-family: "Anta", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.short-stack-regular {
+  font-family: "Short Stack", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+a:link {
+  color: rgb(0, 19, 128);
+  background-color: transparent;
+  text-decoration: none;
+}
+a:visited {
+  color: rgb(148, 0, 0);
+  background-color: transparent;
+  text-decoration: none;
+}
+a:hover {
+  color: rgb(148, 0, 0);
+  background-color: transparent;
+  text-decoration: underline;
+}
+a:active {
+  color: rgb(0, 0, 0);
+  background-color: transparent;
+  text-decoration: underline;
 }
 

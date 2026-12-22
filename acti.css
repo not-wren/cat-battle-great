@@ -6,6 +6,39 @@ body{
     background-image: url('https://user-cdn.hackclub-assets.com/01a29a30-1670-7c27-8384-c7b6827475d0/untitled-pixel-art%401x%20%2817%29.png');
 }
 
+p{
+  font-family: "Short Stack";
+  text-shadow: 1px 1.5px rgb(255, 255, 255);
+  font-size: larger;
+  color: black;
+}
+
 .corner{
       border-radius: 25px;
+}
+a:link {
+  color: rgb(0, 19, 128);
+  background-color: transparent;
+  text-decoration: none;
+}
+a:visited {
+  color: rgb(148, 0, 0);
+  background-color: transparent;
+  text-decoration: none;
+}
+a:hover {
+  color: rgb(148, 0, 0);
+  background-color: transparent;
+  text-decoration: underline;
+}
+a:active {
+  color: rgb(0, 0, 0);
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+.short-stack-regular {
+  font-family: "Short Stack", cursive;
+  font-weight: 400;
+  font-style: normal;
 }

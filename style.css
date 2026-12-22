@@ -32,3 +32,24 @@ a{
     text-align: center;
     font-size: larger;
 }
+
+a:link {
+  color: rgb(0, 19, 128);
+  background-color: transparent;
+  text-decoration: none;
+}
+a:visited {
+  color: rgb(148, 0, 0);
+  background-color: transparent;
+  text-decoration: none;
+}
+a:hover {
+  color: rgb(148, 0, 0);
+  background-color: transparent;
+  text-decoration: underline;
+}
+a:active {
+  color: rgb(0, 0, 0);
+  background-color: transparent;
+  text-decoration: underline;
+}
